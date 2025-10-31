@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Mi Video</title>
+  <style>
+    :root { --bg:#0f172a; --fg:#e2e8f0; --muted:#94a3b8; --card:#111827; --accent:#38bdf8; }
+    *{box-sizing:border-box}
+    body{margin:0;background:linear-gradient(180deg,#0b1220,#0f172a);color:var(--fg);font-family:system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,Cantarell,Noto Sans,Helvetica,Arial,sans-serif;}
+    header{position:sticky;top:0;background:#0b1220cc;backdrop-filter:blur(6px);border-bottom:1px solid #1f2937}
+    .container{max-width:1080px;margin:0 auto;padding:16px}
+    h1{margin:10px 0;font-weight:800;letter-spacing:.4px}
+    main{padding:24px 0 48px}
+    .card{background:linear-gradient(180deg,#0b1220,#0c1425);border:1px solid #1f2937;border-radius:20px;padding:20px;box-shadow:0 10px 30px #0006}
+    .video-wrap{position:relative;aspect-ratio:16/9;width:100%;border-radius:14px;overflow:hidden;border:1px solid #1f2937;background:#0a0f1a}
+    video{width:100%;height:100%;display:block}
+    .meta{margin-top:14px;color:var(--muted);font-size:.95rem}
+    .btns{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
+    .btn{appearance:none;border:1px solid #1f2937;background:#0b1220;color:var(--fg);padding:10px 14px;border-radius:12px;text-decoration:none;font-weight:600}
+    .btn:hover{border-color:#334155}
+    .btn.accent{background:var(--accent);color:#081018;border-color:#0891b2}
+    footer{border-top:1px solid #1f2937;color:#94a3b8}
+  </style>
+</head>
+<body style="margin:0; padding:0; background:black; overflow:hidden;">
+  <video src="Sin título (3508 x 2481 px).mp4" autoplay muted loop playsinline style="position:fixed; top:0; left:0; width:100vw; height:100vh; object-fit:cover;">
+    Tu navegador no soporta video HTML5.
+  </video>
+</body>
+</html>
